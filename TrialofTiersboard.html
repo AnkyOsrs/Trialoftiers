@@ -732,7 +732,7 @@ const TIERS = {
   apprentice: { label:"Apprentice",  unlock:1,  kc:50,   ca:true },
   jad:        { label:"Fight Caves", unlock:30, kc:1,    ca:false,
                 kcText:"Kill TzTok-Jad — a Fight Caves completion" },
-  adept:      { label:"Adept",       unlock:35, kc:50,   ca:true },
+  adept:      { label:"Adept",       unlock:35, kc:75,   ca:true },
   slayer:     { label:"Slayer (Optional)",      unlock:60, kc:100,  ca:true },
   expert:     { label:"Expert",      unlock:60, kc:100,  ca:true },
   master:     { label:"Master",      unlock:80, kc:100,  ca:true },
@@ -872,7 +872,7 @@ const nameOf = id => NAME_OVERRIDES[id] || id.replace(/-/g, " ");
 
 function kcTextFor(tier){
   const t = TIERS[tier];
-  return t.kcText || `${t.kc} KC on that boss`;
+  return t.kcText || `${t.kc} KC Required`;
 }
 
 
